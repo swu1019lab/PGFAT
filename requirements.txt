@@ -5,3 +5,4 @@ biopython
 scipy
 tqdm
 tomli
+scikit-learn
